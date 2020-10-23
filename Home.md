@@ -33,4 +33,8 @@ bagaimana caranya menggambar, seperti persepektif, dan lain-lain.
 
 Ghost087@protonmail.com
 
+***
+## documentasi saya yang lain
+http://batumz.herokuapp.com/wiki/
+
 # Sekian terimakasih
