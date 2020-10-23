@@ -1,4 +1,4 @@
-## install driver nvidia-340
+## install driver nvidia-340 "ubuntu"
 untuk GT730
 
 ```
