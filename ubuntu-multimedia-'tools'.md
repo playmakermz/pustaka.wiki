@@ -18,6 +18,9 @@ sudo apt install vlc
 
 * Inkscape ( membuat logo )
 <https://inkscape.org/news/2017/>
+```
+sudo apt install inkscape
+```
 
 * GIMP ( foto editing )
 <https://www.gimp.org/>
