@@ -7,10 +7,11 @@
 <https://www.audacityteam.org/>
 
 * vlc ( video stream )
+<https://www.videolan.org/vlc/index.html>
 ```
 sudo apt install vlc
 ```
-<https://www.videolan.org/vlc/index.html>
+
 
 * Blender ( 3D models )
 <https://www.blender.org/>
