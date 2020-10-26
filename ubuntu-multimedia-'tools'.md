@@ -15,6 +15,9 @@ sudo apt install vlc
 
 * Blender ( 3D models )
 <https://www.blender.org/>
+```
+sudo apt install inkscape
+```
 
 * Inkscape ( membuat logo )
 <https://inkscape.org/news/2017/>
