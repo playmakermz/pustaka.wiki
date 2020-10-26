@@ -3,9 +3,12 @@
 * Kdenlive ( video editing)
 <https://kdenlive.org/en/>
 
+***
 * Audacity ( audio editing )
 <https://www.audacityteam.org/>
 
+
+***
 * vlc ( video stream )
 <https://www.videolan.org/vlc/index.html>
 ```
@@ -13,24 +16,30 @@ sudo apt install vlc
 ```
 
 
+***
 * Blender ( 3D models )
 <https://www.blender.org/>
 ```
 sudo apt install inkscape
 ```
 
+***
 * Inkscape ( membuat logo )
 <https://inkscape.org/news/2017/>
 ```
 sudo apt install inkscape
 ```
 
+***
 * GIMP ( foto editing )
 <https://www.gimp.org/>
 
+***
 * OBS-studio ( video editing )
 <https://obsproject.com/>
 
+***
 * kazam ( screencast )
 <https://itsfoss.com/kazam-screen-recorder/>
 
+***
