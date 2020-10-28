@@ -42,6 +42,7 @@ kemungkinan yang terjadi
 
 1. jika folder hanya memiliki "execute" permission maka akan "Permission denied"
 2. permission minimal untuk mengakses folder adalah "execute dan read"
+3. jika folder memiliki semua permission tanpa "execute" maka akan "permission denied"
 
 ***
 <https://chmod-calculator.com/>
