@@ -20,7 +20,7 @@ sudo apt install vlc
 * Blender ( 3D models )
 <https://www.blender.org/>
 ```
-sudo apt install inkscape
+#
 ```
 
 ***
@@ -41,5 +41,8 @@ sudo apt install inkscape
 ***
 * kazam ( screencast )
 <https://itsfoss.com/kazam-screen-recorder/>
+```
+sudo apt install kazam
+```
 
 ***
