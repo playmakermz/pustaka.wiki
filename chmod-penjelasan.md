@@ -18,7 +18,7 @@ ls -l
 dan 
 ```
 sudo chmod -R 000 <nama-file>
-# 0 yang pertama = pemilik
+# 0 yang pertama = pemilik atau kita sendiri
 # 0 yang kedua = goup
 # 0 yang ketiga = lainnya
 
@@ -30,6 +30,18 @@ sudo chmod -R 000 <nama-file>
 
 * contoh: 1 + 2 = 3 (hasilnya d-wx)
 * contoh: 2 + 4 = 6 (hasilnya drw )
+
+***
+### Mengubah kepemilikan file
+```
+sudo chown -R <user> code
+```
+
+***
+kemungkinan yang terjadi
+
+1. jika folder hanya memiliki "execute" permission maka akan "Permission denied"
+2. permission minimal untuk mengakses folder adalah "execute dan read"
 
 ***
 <https://chmod-calculator.com/>
