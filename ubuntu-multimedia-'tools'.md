@@ -6,6 +6,9 @@
 ***
 * Audacity ( audio editing )
 <https://www.audacityteam.org/>
+```
+sudo apt install audacity
+```
 
 
 ***
@@ -33,6 +36,9 @@ sudo apt install inkscape
 ***
 * GIMP ( foto editing )
 <https://www.gimp.org/>
+```
+sudo apt install gimp
+```
 
 ***
 * OBS-studio ( video editing )
