@@ -28,8 +28,10 @@ sudo apt install vlc
 
 ***
 * Inkscape ( membuat logo )
-<https://inkscape.org/news/2017/>
+<https://inkscape.org/release/inkscape-1.0.1/gnulinux/ubuntu/ppa/dl/>
 ```
+sudo add-apt-repository ppa:inkscape.dev/stable
+sudo apt update
 sudo apt install inkscape
 ```
 
