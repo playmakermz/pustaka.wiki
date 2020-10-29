@@ -1,6 +1,12 @@
 ## Ubuntu multimedia tools (20.04)
 ***
 * Kdenlive ( video editing)
+<https://launchpad.net/~kdenlive/+archive/ubuntu/kdenlive-stable>
+```
+sudo add-apt-repository ppa:kdenlive/kdenlive-stable
+sudo apt-get update
+sudo apt install kdenlive
+```
 <https://kdenlive.org/en/>
 
 ***
