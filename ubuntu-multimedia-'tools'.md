@@ -21,7 +21,7 @@ sudo apt install audacity
 * vlc ( video stream )
 <https://www.videolan.org/vlc/index.html>
 ```
-sudo apt install vlc
+sudo snap install vlc
 ```
 
 
