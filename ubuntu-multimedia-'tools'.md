@@ -60,3 +60,7 @@ sudo apt install kazam
 ```
 
 ***
+* Visual Studio Code ( text editor )
+<https://code.visualstudio.com/>
+
+***
