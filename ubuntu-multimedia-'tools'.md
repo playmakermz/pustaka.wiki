@@ -64,3 +64,11 @@ sudo apt install kazam
 <https://code.visualstudio.com/>
 
 ***
+* Pinta ( drawing )
+<https://www.pinta-project.com/howto/installing-pinta>
+```
+sudo add-apt-repository ppa:pinta-maintainers/pinta-stable
+sudo apt-get update
+sudo apt-get install pinta
+```
+
