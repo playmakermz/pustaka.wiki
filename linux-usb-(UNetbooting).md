@@ -8,3 +8,7 @@ sudo apt-get update
 sudo apt-get install unetbootin
 
 ```
+
+***
+## link yang mungkin membantu
+<https://dottheslash.wordpress.com/2011/11/29/deleting-all-partitions-on-a-usb-drive/>
