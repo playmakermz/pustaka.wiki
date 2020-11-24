@@ -28,5 +28,7 @@ src = <https://dottheslash.wordpress.com/2011/11/29/deleting-all-partitions-on-a
 ***
 ## membuat ini menjadi fat32
 ```
-$ mkvs.fat -32 dev/sdx1
+$ mkfs.fat -32 dev/sdx1
+# atau
+$ mkfs.fat -n <volume name> /dev/sdx1
 ```
