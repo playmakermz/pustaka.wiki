@@ -16,6 +16,9 @@
 
 8. And wait until process is done
 
+```
+Now your Bootable Media is ready to go..!
+```
 
 ## References
 ****
