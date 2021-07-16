@@ -3,7 +3,7 @@
 ### Buat partisi
 ( 50M BIOS boot ) ( 512M filesystem / boot ) ( 2G swap ) ( sisa untuk root )
 cfdisk atau cgdisk /dev/sda
-###mount disk
+### mount disk
 ```
 mkfs.ext2 /dev/sda2
 mkswap /dev/sda3
