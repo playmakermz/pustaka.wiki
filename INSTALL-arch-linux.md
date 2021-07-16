@@ -55,5 +55,8 @@ grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi
 ## atau
 grub-install --target=i386-pc /dev/sda
 grub-mkconfig -o /boot/grub/grub.cfg
+## pergi ke vim /etc/default/grub dan tambahkan 
+GRUB_DISABLE_OS_PROBER=false
+```
 
 
