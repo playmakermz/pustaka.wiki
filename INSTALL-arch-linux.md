@@ -58,5 +58,7 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ## pergi ke vim /etc/default/grub dan tambahkan 
 GRUB_DISABLE_OS_PROBER=false
 ```
-
+##### Default pass dan user
+root
+12345678
 
