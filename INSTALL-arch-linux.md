@@ -3,7 +3,7 @@
 ### Buat partisi
 ( 50M BIOS boot ) ( 512M filesystem / boot ) ( 2G swap ) ( sisa untuk root )
 cfdisk atau cgdisk /dev/sda
-mount disk
+###mount disk
 ```
 mkfs.ext2 /dev/sda2
 mkswap /dev/sda3
@@ -12,4 +12,27 @@ mkfs.ext4 /dev/sda4
 mount /dev/sda2 /mnt/boot
 mount /dev/sda4 /mnt
 swapon /dev/sda3
+```
+### Percepat Internet
+```
+pacman -Syy
+pacman -S reflector
+cp /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.bak
+reflector -c "IN" -f 12 -l 10 -n 12 --save /etc/pacman.d/mirrorlist
+```
+### Instalasi
+```
+pacstrap /mnt base linux linux-firmware vim nano
+## configure
+genfstab -U /mnt >> /mnt/etc/fstab
+arch-chroot /mnt
+```
+### Timezone
+```
+timedatectl set-timezone Asia/Jakarta
+## edit /etc/locale.gen dan /etc/locale.config
+locale-gen
+echo LANG=en_US.UTF-8 UTF-8 > /etc/locale.conf
+export LANG=en_US.UTF-8 UTF-8
+## ketik di teminal locale gen
 ```
