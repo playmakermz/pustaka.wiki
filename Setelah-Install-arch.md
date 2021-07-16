@@ -19,4 +19,7 @@ DHCP=yes
 
 systemctl restart systemd-networkd
 systemctl restart systemd-resolved
+
+systemctl enable systemd-networkd
+systemctl enable systemd-resolved
 ```
