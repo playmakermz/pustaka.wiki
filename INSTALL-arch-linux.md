@@ -9,7 +9,6 @@ mkfs.ext2 /dev/sda2
 mkswap /dev/sda3
 mkfs.ext4 /dev/sda4
 ## lalu
-mount /dev/sda2 /mnt/boot
 mount /dev/sda4 /mnt
 swapon /dev/sda3
 ```
