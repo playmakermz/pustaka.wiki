@@ -33,7 +33,7 @@ timedatectl set-timezone Asia/Jakarta
 locale-gen
 echo LANG=en_US.UTF-8 UTF-8 > /etc/locale.conf
 export LANG=en_US.UTF-8 UTF-8
-## ketik di teminal locale gen
+## ketik di teminal hwclock --systohc dan locale-gen
 ```
 #### Hostname
 ```
