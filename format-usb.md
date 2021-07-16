@@ -1,6 +1,6 @@
 ## cara menghapus semua data di usb ( linux )
 
-alternatif ( cgdisk /dev/sda )
+alternatif ( cgdisk /dev/sda atau cfdisk /dev/sda )
 
 src = <https://dottheslash.wordpress.com/2011/11/29/deleting-all-partitions-on-a-usb-drive/>
 
