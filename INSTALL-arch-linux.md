@@ -36,3 +36,25 @@ echo LANG=en_US.UTF-8 UTF-8 > /etc/locale.conf
 export LANG=en_US.UTF-8 UTF-8
 ## ketik di teminal locale gen
 ```
+#### Hostname
+```
+echo lieat > /etc/hostname
+touch /etc/hosts
+## vim /etc/hosts
+127.0.0.1	localhost
+::1		localhost
+127.0.1.1	myarch
+```
+#### seting root password
+```
+passwd 
+```
+#### seting terakhir 
+```
+pacman -S grub efibootmgr && mkdir /boot/efi && mount /dev/sda2 /boot/efi 
+grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi
+## atau
+grub-install --target=i386-pc /dev/sda
+grub-mkconfig -o /boot/grub/grub.cfg
+
+
