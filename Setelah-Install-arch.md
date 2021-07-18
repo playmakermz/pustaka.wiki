@@ -1,5 +1,7 @@
 #### Cek
 ```
+rfkill list
+rfkill unblock wifi
 systemctl start systemd-networkd
 systemctl start systemd-resolved
 ## cek
@@ -22,4 +24,14 @@ systemctl restart systemd-resolved
 
 systemctl enable systemd-networkd
 systemctl enable systemd-resolved
+```
+#### Untuk Wireless 
+```
+
+vim /etc/systemd/network/25-wireless.network
+[Match]
+Name=wlan0
+
+[Network]
+DHCP=yes
 ```
