@@ -1,4 +1,5 @@
 ### Masuk ke internet dengan ( iwctl )
+packet penting, ( iw, iwconfig, vim, netctl )
 ### buat password baru ( passwd )
 ### Buat partisi
 ( 50M BIOS boot ) ( 512M filesystem / boot ) ( 2G swap ) ( sisa untuk root )
