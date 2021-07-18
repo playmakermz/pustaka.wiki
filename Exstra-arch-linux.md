@@ -13,5 +13,5 @@ set timezone
 ```
 #### Recommended package
 ```
-pacman -S pcmanfm
+pacman -S pcmanfm gutenprint usbview python-markdown gummi foliate hakuneko-desktop
 ```
