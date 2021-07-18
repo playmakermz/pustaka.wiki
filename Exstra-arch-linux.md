@@ -6,3 +6,8 @@ lsblk
 mount /dev/sdb2
 umount /dev/sdb
 ```
+### Set Timezone
+```
+set timezone Asia/Jakarta
+set timezone
+```
