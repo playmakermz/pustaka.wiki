@@ -11,3 +11,7 @@ umount /dev/sdb
 set timezone Asia/Jakarta
 set timezone
 ```
+#### Recommended package
+```
+pacman -S pcmanfm
+```
