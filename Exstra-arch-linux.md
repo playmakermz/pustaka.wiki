@@ -27,3 +27,8 @@ makepkg -si
 sudo yay -Syu 
 yay -Syu --devel --timeupdate
 ```
+#### Add display manager
+```
+pacman -S GDM # GDM adalah contoh
+sudo systemctl enable gdm.service -f
+```
