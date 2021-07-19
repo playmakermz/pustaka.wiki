@@ -12,3 +12,5 @@
 ```
 #### Test
 ```su - example_user, whoami, sudo whoami```
+#### Refrensi
+<https://www.vultr.com/docs/create-a-sudo-user-on-arch-linux>
