@@ -48,3 +48,10 @@ Sumber <https://www.google.com/amp/s/blog.desdelinux.net/en/install-mini-wifi-ad
 ```
 yaourt -S dkms-8188eu # untuk tl-wn725
 ```
+#### install yay
+Sumber<https://itsfoss.com/best-aur-helpers/>
+```
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+```
