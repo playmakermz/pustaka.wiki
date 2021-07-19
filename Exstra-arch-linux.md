@@ -13,5 +13,17 @@ set timezone
 ```
 #### Recommended package
 ```
-pacman -S pcmanfm gutenprint usbview python-markdown gummi foliate hakuneko-desktop
+pacman -S pcmanfm gutenprint usbview python-markdown gummi foliate, yay -S hakuneko-desktop
+```
+#### Install yay
+sumber <https://www.tecmint.com/install-yay-aur-helper-in-arch-linux-and-manjaro/>
+```
+pacman -S git
+cd /opt
+sudo git clone https://aur.archlinux.org/yay-git.git
+sudo chown -R tecmint:tecmint ./yay-git
+cd yay-git
+makepkg -si
+sudo yay -Syu 
+yay -Syu --devel --timeupdate
 ```
