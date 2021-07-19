@@ -38,3 +38,8 @@ dan atur /etc/locale.gen locale-gen
 ```
 sudo pacman -S noto-fonts-cjk noto-fonts-emoji noto-fonts
 ```
+#### start openssh
+```
+sudo systemctl start sshd
+systemctl status sshd
+```
