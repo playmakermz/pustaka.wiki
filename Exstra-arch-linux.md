@@ -32,3 +32,9 @@ yay -Syu --devel --timeupdate
 pacman -S GDM # GDM adalah contoh
 sudo systemctl enable gdm.service -f
 ```
+#### Add other language firefox
+sumber <https://unix.stackexchange.com/questions/356084/how-can-i-get-japanese-characters-to-show-properly-in-firefox-on-arch>
+dan atur /etc/locale.gen locale-gen
+```
+sudo pacman -S noto-fonts-cjk noto-fonts-emoji noto-fonts
+```
