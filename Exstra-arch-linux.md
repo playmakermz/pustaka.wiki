@@ -43,3 +43,8 @@ sudo pacman -S noto-fonts-cjk noto-fonts-emoji noto-fonts
 sudo systemctl start sshd
 systemctl status sshd
 ```
+#### install tp-link di arch
+Sumber <https://www.google.com/amp/s/blog.desdelinux.net/en/install-mini-wifi-adapter-tp-link-tl-wn725n-v2-on-arch-linux-and-ubuntu-12-04/amp/>
+```
+yaourt -S dkms-8188eu # untuk tl-wn725
+```
