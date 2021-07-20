@@ -48,3 +48,5 @@ sumber <https://askubuntu.com/questions/879037/pavucontrol-stuck-at-establishing
 ``` pacman -S pulseaudio, reboot, pulseaudio --check, pulseaudio -D ```
 #### Jalankan iwctl
 ```systemctl --now enable iwd, iwctl```
+#### Atur brighness di amd laptop
+```pacman -S brightnessctl, brightnessctl s 10```
