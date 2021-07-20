@@ -7,7 +7,7 @@ netctl enable 'wlan0-TOKO INDOWES'
 
 ### Configurasi pulseaudio 
 ```
-vim ~/.profiler
+vim ~/.profiler # didalam profiler file akan dijalankan otomatis
 pulseaudio --start
 ```
 #### Cek
