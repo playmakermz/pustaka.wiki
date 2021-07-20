@@ -13,7 +13,8 @@ set timezone
 ```
 #### Recommended package
 ```
-pacman iwd net-tools netctl networkmanager devmon tlp bluez bluez-utils gparted lynx nitrogen pavucontrol ttf-dejavu ttf
+pacman iwd net-tools netctl networkmanager devmon tlp bluez bluez-utils gparted lynx nitrogen pavucontrol ttf-dejavu ttf-inconsolata deluge
+
 pacman -S pcmanfm gutenprint usbview python-markdown gummi foliate, yay -S hakuneko-desktop
 ```
 #### Install yay
