@@ -52,3 +52,6 @@ sumber <https://askubuntu.com/questions/879037/pavucontrol-stuck-at-establishing
 ```systemctl --now enable iwd, iwctl```
 #### Atur brighness di amd laptop
 ```pacman -S brightnessctl, brightnessctl s 10```
+#### Theme awesomeWM display manager
+<https://wiki.archlinux.org/title/nitrogen>
+```nitrogen directory, vim .profiler, nitrogen --restore &```
