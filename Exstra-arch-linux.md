@@ -20,6 +20,7 @@ pacman -S pcmanfm gutenprint usbview python-markdown gummi foliate, yay -S hakun
 #### Install yay
 sumber <https://www.tecmint.com/install-yay-aur-helper-in-arch-linux-and-manjaro/>
 ```
+pacman -S --needed git base-devel
 pacman -S git
 cd /opt
 sudo git clone https://aur.archlinux.org/yay-git.git
