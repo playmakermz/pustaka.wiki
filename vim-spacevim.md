@@ -1,7 +1,8 @@
 ## SpaceVim 
-saran gunakan ``` gvim ```
+saran gunakan ```pacman -S gvim ```
 ``` curl -sLf https://spacevim.org/install.sh | bash ```
 
+area .SpaceVim.d/init.toml
 ```
 #=============================================================================
 # basic.toml --- basic configuration example for SpaceVim
