@@ -50,3 +50,5 @@ default_height = 30
 ```
 #### Emmet start
 ``` ctrl + e + , ```
+#### start and enable
+1. SPUpdate , 2. SPInstall , 3.  keluar dan masuk kembali
