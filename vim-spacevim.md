@@ -1,4 +1,5 @@
 ## SpaceVim 
+saran gunakan ``` gvim ```
 ``` curl -sLf https://spacevim.org/install.sh | bash ```
 
 ```
