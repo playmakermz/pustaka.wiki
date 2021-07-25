@@ -17,7 +17,7 @@ area .SpaceVim.d/init.toml
     # set spacevim theme. by default colorscheme layer is not loaded,
     # if you want to use more colorscheme, please load the colorscheme
     # layer
-    colorscheme = "gruvbox"
+    colorscheme = "afterglow"
     colorscheme_bg = "dark"
     # Disable guicolors in basic mode, many terminal do not support 24bit
     # true colors
@@ -47,6 +47,15 @@ default_height = 30
 
 [[layers]]
   name = "lang#html"
+
+[[layers]]
+name = 'lang#python'
+
+[[custom_plugins]]
+repo = 'danilo-augusto/vim-afterglow'
+merged = false
+
+
 ```
 #### Emmet start
 ``` ctrl + e + , ```
