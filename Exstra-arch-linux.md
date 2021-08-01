@@ -59,5 +59,3 @@ sumber <https://askubuntu.com/questions/879037/pavucontrol-stuck-at-establishing
 #### Install neovim
 ```sudo pacman -S base-devel cmake unzip ninja tree-sitter curl, sudo pacman -S neovim```
 spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
-#### feh wallpaper change
-``` pacman -S feh; feh --bg-scale foobar.jpg```
