@@ -61,3 +61,5 @@ sumber <https://askubuntu.com/questions/879037/pavucontrol-stuck-at-establishing
 spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Geekbench
 ```yay -S geekbench; geekbench```
+#### Hubungkan dengan handphone
+```yay -S jmtpfs mtpfs```
