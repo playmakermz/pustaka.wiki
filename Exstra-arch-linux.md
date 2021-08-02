@@ -64,3 +64,6 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Hubungkan dengan handphone
 <https://www.youtube.com/watch?v=Ui__g9ThvCI&t=123s>
 ```yay -S jmtpfs mtpfs```
+#### Vlc
+VLC automatically tries to use an available API, but you can override it by going to Tools > Preferences > Input & Codecs
+<https://wiki.archlinux.org/title/VLC_media_player>
