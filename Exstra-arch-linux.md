@@ -62,4 +62,5 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Geekbench
 ```yay -S geekbench; geekbench```
 #### Hubungkan dengan handphone
+<https://www.youtube.com/watch?v=Ui__g9ThvCI&t=123s>
 ```yay -S jmtpfs mtpfs```
