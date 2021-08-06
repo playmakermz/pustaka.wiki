@@ -10,5 +10,5 @@ python -m archinstall
 ``` sudo pacman -S rhythmbox```
 #### Install bluetooth
 src <https://www.jeremymorgan.com/tutorials/linux/how-to-bluetooth-arch-linux/> |||
-``` sudo pacman -S bluez bluez-utils blueman ```
+``` sudo pacman -S bluez bluez-utils blueman ``` |||
 ``` lsmod | grep btusb ; sudo vim /etc/bluetooth/main.conf ; sudo systemctl enable bluetooth.service ```
