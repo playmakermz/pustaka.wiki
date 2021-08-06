@@ -20,7 +20,7 @@ sudo reboot
 modprobe 8188eu # untuk load module
 modprobe -r 8188eu # untuk unload
 ```
-agar bisa dijalankan dengan baik, setiap kali login
+agar bisa dijalankan dengan baik, setiap kali login <https://wiki.archlinux.org/title/Kernel_module>
 ```
 vim /etc/modules-load.d/r8188eu.conf
 r8188eu # hanya ini isinya
