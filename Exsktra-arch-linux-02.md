@@ -20,7 +20,7 @@ sudo reboot
 modprobe 8188eu # untuk load module
 modprobe -r 8188eu # untuk unload
 ```
-agar bisa dijalankan dengan baik, setiap kali login <https://wiki.archlinux.org/title/Kernel_module>
+agar bisa dijalankan dengan baik, setiap kali login <https://wiki.archlinux.org/title/Kernel_module> dan <https://unix.stackexchange.com/questions/71064/systemd-automate-modprobe-command-at-boot-time>
 ```
 vim /etc/modules-load.d/r8188eu.conf
 r8188eu # hanya ini isinya
