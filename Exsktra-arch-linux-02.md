@@ -14,8 +14,9 @@ src <https://www.jeremymorgan.com/tutorials/linux/how-to-bluetooth-arch-linux/> 
 ``` lsmod | grep btusb ; sudo vim /etc/bluetooth/main.conf ; sudo systemctl enable bluetooth.service ```AutoEnable=true
 #### hubungkan dengan tp link r8188eu
 ```
-yay -S 8188eu-dkms
-yay -S 8188eu-dkms-git
+lsmod | grep r8188eu
+yay -S 8188eu-dkms # cek dulu apakah module ini sudah ada atau belum !!
+yay -S 8188eu-dkms-git # cek dulu apakah module ini sudah ada atau belum !!
 sudo reboot
 modprobe 8188eu # untuk load module
 modprobe -r 8188eu # untuk unload
