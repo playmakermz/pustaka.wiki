@@ -12,3 +12,11 @@ python -m archinstall
 src <https://www.jeremymorgan.com/tutorials/linux/how-to-bluetooth-arch-linux/> |||
 ``` sudo pacman -S bluez bluez-utils blueman ``` |||
 ``` lsmod | grep btusb ; sudo vim /etc/bluetooth/main.conf ; sudo systemctl enable bluetooth.service ```
+#### hubungkan dengan tp link r8188eu
+```
+yay -S 8188eu-dkms
+yay -S 8188eu-dkms-git
+sudo reboot
+modprobe 8188eu # untuk load module
+modprobe -r 8188eu # untuk unload
+```
