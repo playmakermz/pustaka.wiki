@@ -1,6 +1,7 @@
 #### gunakan vim plug
 #### neovim dan clipboard
-```yay -S neovim-gtk ``` nvim cara mengunakannya ``` "+y ```
+```yay -S neovim-gtk ``` nvim cara mengunakannya ``` "+y ``` atau ```\y```
+
 download
 ```
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
