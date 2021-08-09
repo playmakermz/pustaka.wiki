@@ -62,7 +62,7 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Geekbench
 ```yay -S geekbench; geekbench```
 #### Hubungkan dengan handphone
-|<https://www.youtube.com/watch?v=Ui__g9ThvCI&t=123s>|<https://wiki.archlinux.org/title/Media_Transfer_Protocol>||
+|<https://www.youtube.com/watch?v=Ui__g9ThvCI&t=123s>|<https://wiki.archlinux.org/title/Media_Transfer_Protocol>|link|
 ```yay -S jmtpfs mtpfs ; sudo pacman -S kio-extras```
 #### Vlc
 VLC automatically tries to use an available API, but you can override it by going to Tools > Preferences > Input & Codecs
