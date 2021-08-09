@@ -64,7 +64,7 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Hubungkan dengan handphone
 1. <https://www.youtube.com/watch?v=Ui__g9ThvCI&t=123s>
 2. <https://wiki.archlinux.org/title/Media_Transfer_Protocol>
-```yay -S jmtpfs mtpfs ; sudo pacman -S kio-extras ; reboot```
+3. ```yay -S jmtpfs mtpfs ; sudo pacman -S kio-extras ; reboot```
 #### Vlc
 VLC automatically tries to use an available API, but you can override it by going to Tools > Preferences > Input & Codecs
 <https://wiki.archlinux.org/title/VLC_media_player>
