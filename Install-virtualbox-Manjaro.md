@@ -1,7 +1,7 @@
 ## Install virtualbox Manjaro
 <https://wiki.manjaro.org/index.php/virtualbox>
 ```
-mhwd-kernel -li
+mhwd-kernel -li atau uname -r
 pacman -Syu virtualbox linux510-virtualbox-host-modules
 sudo vboxreload
 ```
