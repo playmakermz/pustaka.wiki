@@ -21,7 +21,7 @@ area .SpaceVim.d/init.toml
     colorscheme_bg = "dark"
     # Disable guicolors in basic mode, many terminal do not support 24bit
     # true colors
-    enable_guicolors = false
+    enable_guicolors = true
     # Disable statusline separator, if you want to use other value, please
     # install nerd fonts
     statusline_separator = "nil"
@@ -34,11 +34,16 @@ area .SpaceVim.d/init.toml
     # Enable vim compatible mode, avoid changing origin vim key bindings
     vimcompatible = true
 
+
 # Enable autocomplete layer
 [[layers]]
 name = 'autocomplete'
 auto_completion_return_key_behavior = "complete"
 auto_completion_tab_key_behavior = "cycle"
+
+
+[[layers]]
+name = "default"
 
 [[layers]]
 name = 'shell'
@@ -46,18 +51,29 @@ default_position = 'top'
 default_height = 30
 
 [[layers]]
-  name = "lang#html"
+name = "lang#html"
+format_on_save = true
 
 [[layers]]
 name = 'lang#python'
+
+[[layers]]
+name = 'format'
+
 
 [[custom_plugins]]
 repo = 'danilo-augusto/vim-afterglow'
 merged = false
 
 
+[options]
+bootstrap_before = 'myspacevim#before'
+bootstrap_after = 'myspacevim#after'
 ```
 #### Emmet start
 ``` ctrl + e + , ```
 #### start and enable
 1. SPUpdate , 2. SPInstall , 3.  keluar dan masuk kembali
+#### copy paste
+masuk mode visual
+``` "+y atau \y ```
