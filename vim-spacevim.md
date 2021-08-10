@@ -76,5 +76,5 @@ merged = false
 #### Format html
 src <https://linux.die.net/man/1/tidy>
 ```tidy -m index.html```
-#### saran html
+#### saran theme vim
 <https://github.com/dracula/vim> # ini bisa untuk vim
