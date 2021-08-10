@@ -77,3 +77,5 @@ bootstrap_after = 'myspacevim#after'
 #### copy paste
 masuk mode visual
 ``` "+y atau \y ```
+#### Format html
+```tidy -m index.html```
