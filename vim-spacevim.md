@@ -1,6 +1,6 @@
 ## SpaceVim 
 saran gunakan ```pacman -S gvim ``` ,
-``` curl -sLf https://spacevim.org/install.sh | bash ```
+``` curl -sLf https://spacevim.org/install.sh | bash ```, ```ls | grep 'ls'```
 
 area .SpaceVim.d/init.toml
 ```
