@@ -78,4 +78,5 @@ bootstrap_after = 'myspacevim#after'
 masuk mode visual
 ``` "+y atau \y ```
 #### Format html
+src <https://linux.die.net/man/1/tidy>
 ```tidy -m index.html```
