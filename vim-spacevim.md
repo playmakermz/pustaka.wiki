@@ -1,6 +1,7 @@
 ## SpaceVim 
 saran gunakan ```pacman -S gvim ``` ,
 ``` curl -sLf https://spacevim.org/install.sh | bash ```, ```ls | grep 'ls'```
++ install ``` pip install --user pynvim```
 
 area .SpaceVim.d/init.toml
 ```
