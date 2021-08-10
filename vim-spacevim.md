@@ -52,14 +52,9 @@ default_height = 30
 
 [[layers]]
 name = "lang#html"
-format_on_save = true
 
 [[layers]]
 name = 'lang#python'
-
-[[layers]]
-name = 'format'
-
 
 [[custom_plugins]]
 repo = 'danilo-augusto/vim-afterglow'
