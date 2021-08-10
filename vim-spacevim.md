@@ -74,9 +74,8 @@ bootstrap_after = 'myspacevim#after'
 ``` ctrl + e + , ```
 #### start and enable
 1. SPUpdate , 2. SPInstall , 3.  keluar dan masuk kembali
-#### copy paste
-masuk mode visual
-``` "+y atau \y ```
+#### neovim dan clipboard
+```yay -S neovim-gtk ``` nvim cara mengunakannya ``` "+y ``` atau ```\y```
 #### Format html
 src <https://linux.die.net/man/1/tidy>
 ```tidy -m index.html```
