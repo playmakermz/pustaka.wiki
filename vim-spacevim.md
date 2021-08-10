@@ -65,10 +65,6 @@ name = 'format'
 repo = 'danilo-augusto/vim-afterglow'
 merged = false
 
-
-[options]
-bootstrap_before = 'myspacevim#before'
-bootstrap_after = 'myspacevim#after'
 ```
 #### Emmet start
 ``` ctrl + e + , ```
