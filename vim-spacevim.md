@@ -16,23 +16,23 @@ area .SpaceVim.d/init.toml
 [options]
     # set spacevim theme. by default colorscheme layer is not loaded,
     # if you want to use more colorscheme, please load the colorscheme
-    # layer
+    # layer, the value of this option is a string.
     colorscheme = "afterglow"
     colorscheme_bg = "dark"
     # Disable guicolors in basic mode, many terminal do not support 24bit
-    # true colors
+    # true colors, the type of the value is boolean, true or false.
     enable_guicolors = true
     # Disable statusline separator, if you want to use other value, please
     # install nerd fonts
     statusline_separator = "nil"
     statusline_iseparator = "bar"
     buffer_index_type = 4
-    windows_index_type = 3
-    enable_tabline_filetype_icon = false
-    enable_statusline_mode = false
-    statusline_unicode_symbols = false
-    # Enable vim compatible mode, avoid changing origin vim key bindings
-    vimcompatible = true
+    # Display file type icon on the tabline, If you do not have nerd fonts
+    # installed, please change the value to false
+    enable_tabline_filetype_icon = true
+    # Display current mode text on statusline, by default It is disabled,
+    # only color will be changed when switch modes.
+    enable_statusline_mode = true
 
 
 # Enable autocomplete layer
@@ -40,7 +40,6 @@ area .SpaceVim.d/init.toml
 name = 'autocomplete'
 auto_completion_return_key_behavior = "complete"
 auto_completion_tab_key_behavior = "cycle"
-
 
 [[layers]]
 name = "default"
@@ -51,10 +50,16 @@ default_position = 'top'
 default_height = 30
 
 [[layers]]
+name = 'format'
+format_on_save = true
+
+[[layers]]
 name = "lang#html"
+format_on_save = true
 
 [[layers]]
 name = 'lang#python'
+format_on_save = true
 
 [[custom_plugins]]
 repo = 'danilo-augusto/vim-afterglow'
