@@ -15,7 +15,7 @@ set timezone
 ```
 pacman -S iwd net-tools netctl networkmanager devmon tlp bluez bluez-utils gparted lynx nitrogen pavucontrol ttf-dejavu ttf-inconsolata deluge
 
-pacman -S gutenprint usbview python-markdown gummi foliate nomacs firefox vlc qbittorrent unrar okular flameshot
+pacman -S gutenprint usbview python-markdown gummi foliate nomacs firefox vlc qbittorrent unrar okular flameshot ark
 ```
 #### Install yay
 sumber <https://www.tecmint.com/install-yay-aur-helper-in-arch-linux-and-manjaro/>
