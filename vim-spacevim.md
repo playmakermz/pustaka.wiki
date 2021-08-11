@@ -66,6 +66,10 @@ format_on_save = true
 repo = 'danilo-augusto/vim-afterglow'
 merged = false
 
+[[custom_plugins]]
+repo = 'Shougo/vimproc.vim'
+merged = false
+
 ```
 #### Emmet start
 ``` ctrl + e + , ```
@@ -78,3 +82,5 @@ src <https://linux.die.net/man/1/tidy>
 ```tidy -m index.html```
 #### saran theme vim
 <https://github.com/dracula/vim> # ini bisa untuk vim
+#### tambah pip 
+```pip install --user pynvim```
