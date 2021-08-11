@@ -69,3 +69,6 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 #### Vlc
 VLC automatically tries to use an available API, but you can override it by going to Tools > Preferences > Input & Codecs
 <https://wiki.archlinux.org/title/VLC_media_player>
+
+#### Refrensi
++ <https://askubuntu.com/questions/707665/no-archiving-compressing-tool-in-dolphin-context-menu-kubuntu-15-10>
