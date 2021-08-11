@@ -34,6 +34,8 @@ area .SpaceVim.d/init.toml
     # Display current mode text on statusline, by default It is disabled,
     # only color will be changed when switch modes.
     enable_statusline_mode = true
+    bootstrap_before = 'myspacevim#before'
+    bootstrap_after = 'myspacevim#after'
 
 
 # Enable autocomplete layer
@@ -70,6 +72,18 @@ merged = false
 repo = 'Shougo/vimproc.vim'
 merged = false
 
+```
+#### spacevim bootstrap
+```
+function! myspacevim#before() abort
+" sebelum load 
+endfunction
+
+function! myspacevim#after() abort
+    " sesudah load
+endfunction
+
+" area .SpaceVim.d/autoload/myspacevim.vim 
 ```
 #### Emmet start
 ``` ctrl + e + , ```
