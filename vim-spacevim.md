@@ -76,7 +76,8 @@ merged = false
 #### spacevim bootstrap
 ```
 function! myspacevim#before() abort
-" sebelum load 
+" sebelum load src https://github.com/SpaceVim/SpaceVim/issues/1869
+let g:spacevim_relativenumber = 0
 endfunction
 
 function! myspacevim#after() abort
