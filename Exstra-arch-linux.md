@@ -16,6 +16,8 @@ set timezone
 pacman -S iwd net-tools netctl networkmanager devmon tlp bluez bluez-utils gparted lynx nitrogen pavucontrol ttf-dejavu ttf-inconsolata deluge  
 
 pacman -S gutenprint usbview python-markdown gummi foliate nomacs firefox vlc qbittorrent unrar okular flameshot ark rhythmbox python-pip plasma-nm
+
+sudo systemctl enable NetworkManager
 ```
 #### Install yay
 sumber <https://www.tecmint.com/install-yay-aur-helper-in-arch-linux-and-manjaro/>
@@ -72,3 +74,4 @@ VLC automatically tries to use an available API, but you can override it by goin
 
 #### Refrensi
 + <https://askubuntu.com/questions/707665/no-archiving-compressing-tool-in-dolphin-context-menu-kubuntu-15-10>
++ <https://help.ubuntu.com/community/NetworkManager>
