@@ -19,3 +19,4 @@ OPS = Open Setting
 #### Refrensi
 <https://www.youtube.com/watch?v=exQh0_JKBJQ>
 <https://github.com/manilarome/the-glorious-plasma-setup>
+<https://drive.google.com/file/d/1YNUCTVgFBQROY5fSOUVHclmgT6iLVVqm/view?usp=sharing> download ini
