@@ -14,3 +14,4 @@ Judul  |   Link                       | Deskripsi
 ------ | ---------------------------- | ----------
 sandstrom | <https://sandstorm.io/install> | Sandstrom self hosting
 Install nextcloud | <https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-nextcloud-on-ubuntu-20-04> | cara install nextcloud
+Snap | <https://snapcraft.io/docs/installing-snap-on-arch-linux> | install snap arch
