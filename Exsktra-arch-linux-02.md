@@ -28,3 +28,33 @@ r8188eu # hanya ini isinya
 ```
 #### Disable kde wallet
 <https://bbs.archlinux.org/viewtopic.php?id=202174>
+#### Network untuk arch
+```
+# untuk wifi
+sudo pacman -S wpa_supplicant wireless_tools networkmanager
+# mobile network
+sudo pacman -S modemmanager mobile-broadband-provider-info usb_modeswitch
+# butuh ui
+sudo pacman -S nm-connection-editor network-manager-applet
+# Hidupkan network manager
+sudo systemctl enable NetworkManager.service
+# Matikan dhcpd agar tidak konflik
+sudo systemctl disable dhcpcd.service
+# jika butuh bantuan wireless aktivkan
+sudo systemctl enable wpa_supplicant.service
+# jalankan networkmanager
+sudo systemctl start NetworkManager.service
+# optional 
+sudo reboot
+# cari wifi
+nmcli device wifi list
+# hubungkan ke jaringan
+nmcli device wifi connect <SSID> password <SSID_password>
+# list semua koneksi
+nmcli connection show
+# status device
+nmcli connection show
+# disconect koneksi
+nmcli device disconnect <interface>
+```
+sumber <https://linuxhint.com/arch_linux_network_manager/>
