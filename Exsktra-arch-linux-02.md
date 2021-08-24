@@ -26,3 +26,5 @@ agar bisa dijalankan dengan baik, setiap kali login <https://wiki.archlinux.org/
 vim /etc/modules-load.d/r8188eu.conf
 r8188eu # hanya ini isinya
 ```
+#### Disable kde wallet
+<https://bbs.archlinux.org/viewtopic.php?id=202174>
