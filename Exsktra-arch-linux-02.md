@@ -53,8 +53,8 @@ nmcli device wifi connect <SSID> password <SSID_password>
 # list semua koneksi
 nmcli connection show
 # status device
-nmcli connection show
-# disconect koneksi
+nmcli --ask device wifi connect <ssid>
+# disconect koneksi / jika ada eror seperti password ada tapi eror
 nmcli device disconnect <interface>
 ```
-sumber <https://linuxhint.com/arch_linux_network_manager/>
+sumber <https://linuxhint.com/arch_linux_network_manager/> <br> <https://www.google.com/amp/s/www.makeuseof.com/connect-to-wifi-with-nmcli/amp/> <br> <https://itectec.com/unixlinux/linux-unable-to-connect-to-any-wifi-with-networkmanager-due-to-error-secrets-were-required-but-not-provided/> <br> <https://forum.salixos.org/viewtopic.php?f=30&t=7284>
