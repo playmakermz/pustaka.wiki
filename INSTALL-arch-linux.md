@@ -63,3 +63,5 @@ GRUB_DISABLE_OS_PROBER=false
 root
 12345678
 
+#### Cara lain
+<https://gitlab.com/drawpalace/wiki/-/wikis/Install-arch-linux-UEFI-02>
