@@ -12,3 +12,12 @@ In case of any Issue and for further insight see: AUR canon-pixma-lt7500-complet
 6. ```sudo systemctl enable org.cups.cupsd.service```
 7. buka aplikasi perinter
 8. http://localhost:631/admin
+
+### Untuk arch linux
+1. ``` sudo pacman -S cups cups-pdf ```
+1. ```systemctl list-unit-files | grep 'cups' # optional, enable every cups system ```
+1. ``` sudo systemctl restart cups; sudo systemctl start cups ;sudo systemctl enable cups ```
+1. ``` sudo pacman -S print-manager # optional install gutenprint, but in my case, i don't need```
+##### Refrensi
+<https://askubuntu.com/questions/547131/kde-5-plasma-printer-configuration-module-not-found> <br>
+<https://gist.github.com/notdodo/660a2a67b9bc8a815ba537530137636a>
