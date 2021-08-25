@@ -35,6 +35,7 @@ Ghost087@protonmail.com
 
 ***
 ## documentasi saya yang lain
-http://batumz.herokuapp.com/wiki/
+http://batumz.herokuapp.com/wiki/ <br>
+https://gitlab.com/drawpalace/wiki/-/wikis/home <br>
 
 # Sekian terimakasih
