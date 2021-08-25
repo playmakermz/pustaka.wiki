@@ -58,3 +58,6 @@ nmcli --ask device wifi connect <ssid>
 nmcli device disconnect <interface>
 ```
 sumber <https://linuxhint.com/arch_linux_network_manager/> <br> <https://www.google.com/amp/s/www.makeuseof.com/connect-to-wifi-with-nmcli/amp/> <br> <https://itectec.com/unixlinux/linux-unable-to-connect-to-any-wifi-with-networkmanager-due-to-error-secrets-were-required-but-not-provided/> <br> <https://forum.salixos.org/viewtopic.php?f=30&t=7284>
+
+### screenshot
+``` sudo pacman -S spectacle```
