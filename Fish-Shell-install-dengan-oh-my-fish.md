@@ -15,6 +15,14 @@ omf list
 ```
 set -g theme_nerd_fonts yes
 set theme_color_scheme nord  
+## untuk membuat ini selalu jalan / default
+vim ~/.config/fish/config.fish  
+## isi dari config.fish
+if status is-interactive
+    # Commands to run in interactive sessions can go here
+    set theme_color_scheme nord
+end
+
 ```
 ## Delete theme
 ```
