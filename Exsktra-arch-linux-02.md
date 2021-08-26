@@ -61,3 +61,11 @@ sumber <https://linuxhint.com/arch_linux_network_manager/> <br> <https://www.goo
 
 ### screenshot
 ``` sudo pacman -S spectacle```
+
+### otomatis configure kde tiling
+```
+git clone https://github.com/faho/kwin-tiling.git
+cd kwin-tiling
+plasmapkg2 --type kwinscript -i .
+```
+<https://www.addictivetips.com/ubuntu-linux-tips/enable-tiling-window-support-in-kde-plasma-5/>
