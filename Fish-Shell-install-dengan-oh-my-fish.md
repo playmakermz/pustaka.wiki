@@ -11,6 +11,15 @@ omf install bobthefish
 omf theme bobthefish
 omf list
 ```
+## select theme for bobthefish
+```
+set -g theme_nerd_fonts yes
+set theme_color_scheme nord  
+```
+## Delete theme
+```
+omf remove themename
+```
 ## install find launcher
 ```
 yay -S ulauncher
