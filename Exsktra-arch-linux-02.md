@@ -76,5 +76,6 @@ plasmapkg2 --type kwinscript -i .
 mkdir -p ~/.local/share/kservices5
 ln -sf ~/.local/share/kwin/scripts/quarter-tiling/metadata.desktop ~/.local/share/kservices5/kwin-script-quarter-tiling.desktop
 # buka setting kwin script, dan lakukan configure sesuka anda
+# ctrl + f1 untuk pindah desktop
 ```
 sumber <https://github.com/Jazqa/kwin-quarter-tiling>
