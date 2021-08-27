@@ -61,6 +61,7 @@ sumber <https://linuxhint.com/arch_linux_network_manager/> <br> <https://www.goo
 
 ### screenshot
 ``` sudo pacman -S spectacle```
+configure shortcut di kde
 
 ### otomatis configure kde tiling
 ```
