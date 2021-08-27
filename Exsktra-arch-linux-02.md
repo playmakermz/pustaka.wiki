@@ -79,3 +79,8 @@ ln -sf ~/.local/share/kwin/scripts/quarter-tiling/metadata.desktop ~/.local/shar
 # ctrl + f1 untuk pindah desktop
 ```
 sumber <https://github.com/Jazqa/kwin-quarter-tiling>
+#### Ranger and file icon
+```
+git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger/plugins/ranger_devicons
+echo "default_linemode devicons" >> $HOME/.config/ranger/rc.conf # sesuaikan dengan tempat rc.conf milik ranger
+```
