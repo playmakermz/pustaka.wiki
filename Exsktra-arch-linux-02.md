@@ -18,8 +18,8 @@ lsmod | grep r8188eu
 yay -S 8188eu-dkms # cek dulu apakah module ini sudah ada atau belum !!
 yay -S 8188eu-dkms-git # cek dulu apakah module ini sudah ada atau belum !!
 sudo reboot
-modprobe 8188eu # untuk load module
-modprobe -r 8188eu # untuk unload
+modprobe r8188eu # untuk load module
+modprobe -r r8188eu # untuk unload
 ```
 agar bisa dijalankan dengan baik, setiap kali login <https://wiki.archlinux.org/title/Kernel_module> dan <https://unix.stackexchange.com/questions/71064/systemd-automate-modprobe-command-at-boot-time>
 ```
