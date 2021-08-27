@@ -84,3 +84,4 @@ sumber <https://github.com/Jazqa/kwin-quarter-tiling>
 git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger/plugins/ranger_devicons
 echo "default_linemode devicons" >> $HOME/.config/ranger/rc.conf # sesuaikan dengan tempat rc.conf milik ranger
 ```
+src <https://github.com/alexanderjeurissen/ranger_devicons>
