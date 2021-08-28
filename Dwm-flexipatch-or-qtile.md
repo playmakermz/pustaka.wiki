@@ -16,3 +16,11 @@ Dwm flexipatch <https://github.com/bakkeby/dwm-flexipatch/blob/master/config.def
 dwm example <https://gitlab.com/dwt1/dwm-distrotube/-/tree/master> <br>
 dwm status <https://dwm.suckless.org/status_monitor/> <br>
 awesome install <https://medium.com/@lhennessy/psychedelic-awesome-wm-on-arch-linux-6f8dc053a133> <br>
+
+## Qtile
+```
+sudo pacman -Syy qtile termite nitrogen picom lightdm lightdm-gtk-greeter firefox pcmanfm archlinux-wallpaper lxappearance arc-gtk-theme arc-icon-them 
+sudo systemctl enable lightdm
+reboot
+```
+```
