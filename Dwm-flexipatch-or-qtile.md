@@ -23,4 +23,4 @@ sudo pacman -Syy qtile nitrogen picom lightdm lightdm-gtk-greeter firefox pcmanf
 sudo systemctl enable lightdm
 reboot
 ```
-```
+refrensi: <https://wiki.archlinux.org/title/Xinit> ; <https://www.debugpoint.com/2021/03/failed-to-start-lightdm/> ; <https://wiki.archlinux.org/title/Qtile> [if setuptools missing](https://stackoverflow.com/questions/7446187/no-module-named-pkg-resources) <https://www.youtube.com/watch?v=Y5uc-jquV6c>
