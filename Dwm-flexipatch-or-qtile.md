@@ -19,7 +19,7 @@ awesome install <https://medium.com/@lhennessy/psychedelic-awesome-wm-on-arch-li
 
 ## Qtile
 ```
-sudo pacman -Syy qtile termite nitrogen picom lightdm lightdm-gtk-greeter firefox pcmanfm archlinux-wallpaper lxappearance arc-gtk-theme arc-icon-them 
+sudo pacman -Syy qtile nitrogen picom lightdm lightdm-gtk-greeter firefox pcmanfm archlinux-wallpaper lxappearance arc-gtk-theme arc-icon-theme
 sudo systemctl enable lightdm
 reboot
 ```
