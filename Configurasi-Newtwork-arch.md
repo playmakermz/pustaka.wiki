@@ -47,3 +47,14 @@ Name=wlan0
 [Network]
 DHCP=yes
 ```
+
+# Install wifi-menu
+```
+sudo pacman -S dialog
+sudo wifi-menu -o # ini untuk membuat note wlan di netctl
+# hubungkan wifinya berhasil atau tidak tidak masalah
+sudo netctl enable wlan0 'isi sesuai nama config di netctl'
+lalu hubungkan wifi dengan nmcli atau kde wifi
+```
+<https://unix.stackexchange.com/questions/80493/arch-linux-connect-network-is-unreachable> <br> <https://unix.stackexchange.com/questions/104996/cant-connect-to-wlan-with-netctl>
+```
