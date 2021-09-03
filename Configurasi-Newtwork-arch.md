@@ -56,5 +56,6 @@ sudo wifi-menu -o # ini untuk membuat note wlan di netctl
 sudo netctl enable wlan0 'isi sesuai nama config di netctl'
 lalu hubungkan wifi dengan nmcli atau kde wifi
 ```
+jika ada masalah network address eror atau semacamnya `sudo systemctl restart dhcpcd.service ; sudo systemctl start dhcpcd` <br>
 <https://unix.stackexchange.com/questions/80493/arch-linux-connect-network-is-unreachable> <br> <https://unix.stackexchange.com/questions/104996/cant-connect-to-wlan-with-netctl>
 ```
