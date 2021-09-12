@@ -58,7 +58,6 @@ lalu hubungkan wifi dengan nmcli atau kde wifi
 ```
 jika ada masalah network address eror atau semacamnya `sudo systemctl restart dhcpcd.service ; sudo systemctl start dhcpcd` <br>
 <https://unix.stackexchange.com/questions/80493/arch-linux-connect-network-is-unreachable> <br> <https://unix.stackexchange.com/questions/104996/cant-connect-to-wlan-with-netctl>
-```
 
 # nonaktifkan otomatis cek koneksi
 ``` 
