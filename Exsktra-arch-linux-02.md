@@ -86,6 +86,7 @@ git clone https://github.com/alexanderjeurissen/ranger_devicons ~/.config/ranger
 echo "default_linemode devicons" >> $HOME/.config/ranger/rc.conf # sesuaikan dengan tempat rc.conf milik ranger
 ```
 src <https://github.com/alexanderjeurissen/ranger_devicons>
+Ranger cheat sheet<https://gist.github.com/heroheman/aba73e47443340c35526755ef79647eb>
 #### Ranger Image view
 ```
 sudo pacman -S uberzug
@@ -95,3 +96,8 @@ set preview_images true
 set preview_images_method ueberzug
 ```
 src: <https://github.com/ranger/ranger/wiki/Image-Previews> <https://askubuntu.com/questions/1222930/image-preview-doesnt-work-in-ranger>
+
+# arch unable lock database
+`sudo rm /var/lib/pacman/db.lck`
+Src <https://www.google.com/search?q=arch+unable+to+lock+database&oq=arch+unab&aqs=chrome.1.69i57j0i273j0i512l2j69i60.3578j1j7&client=ms-android-samsung-gj-rev1&sourceid=chrome-mobile&ie=UTF-8>
+<https://archived.forum.manjaro.org/t/how-to-solve-the-unable-to-lock-database-or-failed-to-synchronize-any-databases-errors/3939>
