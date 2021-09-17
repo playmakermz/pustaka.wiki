@@ -10,8 +10,10 @@ In case of any Issue and for further insight see: AUR canon-pixma-lt7500-complet
 4. ```sudo pacman -Sy cups cups-pdf```
 5. ```sudo systemctl start org.cups.cupsd.service```
 6. ```sudo systemctl enable org.cups.cupsd.service```
+7. `sudo pacman -S print-manager # install GUI application printer`
 7. buka aplikasi perinter
 8. http://localhost:631/admin
+9. Install canon TS300 series, di aplikasi printer
 
 ### Untuk arch linux
 1. ``` sudo pacman -S cups cups-pdf ```
