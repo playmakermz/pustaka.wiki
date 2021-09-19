@@ -1,3 +1,6 @@
+## Add battery icon xfce
+<https://forum.xfce.org/viewtopic.php?id=6956>
+click kanan, add new item, battery
 ## Cara mudah install arch linux
 
 masuk kedalam arch linux dan tekan 
