@@ -69,7 +69,8 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 3. ```yay -S jmtpfs mtpfs ; sudo pacman -S kio-extras ; reboot``` Atau
 + ``` yay -S simple-mtpfs ; simple-mtpfs -l ;simple-mtpfs --device 1 ~/mnt```
 #### Vlc
-VLC automatically tries to use an available API, but you can override it by going to Tools > Preferences > Input & Codecs
+VLC automatically tries to use an available API, but you can override it by going to  
+Tools > Preferences > Input & Codecs and choosing the suitable option under Hardware-accelerated decoding
 <https://wiki.archlinux.org/title/VLC_media_player>
 
 #### Refrensi
