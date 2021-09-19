@@ -70,7 +70,7 @@ spacevim <https://spacevim.org/quick-start-guide/#linux-and-macos>
 + ``` yay -S simple-mtpfs ; simple-mtpfs -l ;simple-mtpfs --device 1 ~/mnt```
 #### Vlc
 VLC automatically tries to use an available API, but you can override it by going to  
-Tools > Preferences > Input & Codecs and choosing the suitable option under Hardware-accelerated decoding
+Tools > Preferences > Input & Codecs and choosing the suitable option under Hardware-accelerated decoding e.g. Video Acceleration (VA) API for VA-API
 <https://wiki.archlinux.org/title/VLC_media_player>
 
 #### Refrensi
