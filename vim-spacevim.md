@@ -94,7 +94,7 @@ endfunction
 ```yay -S neovim-gtk ``` nvim cara mengunakannya ``` "+y ``` atau ```\y```
 #### Format html
 src <https://linux.die.net/man/1/tidy>
-```tidy -m index.html```
+```tidy -im index.html```
 #### saran theme vim
 <https://github.com/dracula/vim> # ini bisa untuk vim
 #### tambah pip 
