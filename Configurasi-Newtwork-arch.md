@@ -50,7 +50,7 @@ DHCP=yes
 
 # Install wifi-menu
 ```
-sudo pacman -S dialog
+sudo pacman -S dialog netctl
 sudo wifi-menu -o # ini untuk membuat note wlan di netctl
 # hubungkan wifinya berhasil atau tidak tidak masalah
 sudo netctl enable wlan0 'isi sesuai nama config di netctl'
