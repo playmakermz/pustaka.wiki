@@ -53,7 +53,7 @@ DHCP=yes
 sudo pacman -S dialog netctl
 sudo wifi-menu -o # ini untuk membuat note wlan di netctl
 # hubungkan wifinya berhasil atau tidak tidak masalah
-sudo netctl enable wlan0 'isi sesuai nama config di netctl'
+sudo netctl enable wlan0 #'isi sesuai nama config di netctl'
 lalu hubungkan wifi dengan nmcli atau kde wifi
 ```
 jika ada masalah network address eror atau semacamnya `sudo systemctl restart dhcpcd.service ; sudo systemctl start dhcpcd` <br>
@@ -65,6 +65,9 @@ jika ada masalah network address eror atau semacamnya `sudo systemctl restart dh
 [connectivity] 
 .set.enabled=false
 ```
+## Automatically setting up password for KDE
+open system settings > you WIFI ssid > wi-fi security > input wifi password and store password for all user
+
 Src <https://wiki.archlinux.org/title/NetworkManager#Checking_connectivity>
 <https://forum.manjaro.org/t/kde-network-manager-and-limited-connectivity/34898/3>
 <https://github.com/jlucidar/FabMo-Platform/tree/master/Arch_linux_config/rtl8188CUS-driver-beaglebone>
