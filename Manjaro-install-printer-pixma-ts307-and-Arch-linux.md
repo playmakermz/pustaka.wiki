@@ -20,6 +20,15 @@ In case of any Issue and for further insight see: AUR canon-pixma-lt7500-complet
 1. ```systemctl list-unit-files | grep 'cups' # optional, enable every cups system ```
 1. ``` sudo systemctl restart cups; sudo systemctl start cups ;sudo systemctl enable cups ```
 1. ``` sudo pacman -S print-manager # optional install gutenprint, but in my case, i don't need```
+
+## Langkah-langkah ku 
+```
+sudo pacman -Syu cups cups-pdf net-tools
+yay -Sy canon-pixma-lt7500-complete
+sudo pacman -S system-config-printer
+sudo systemctl start cups; sudo systemctl restart cups; sudo systemctl enable cups
+```
 ##### Refrensi
-<https://askubuntu.com/questions/547131/kde-5-plasma-printer-configuration-module-not-found> <br>
-<https://gist.github.com/notdodo/660a2a67b9bc8a815ba537530137636a>
+- <https://askubuntu.com/questions/547131/kde-5-plasma-printer-configuration-module-not-found> <br>
+- <https://gist.github.com/notdodo/660a2a67b9bc8a815ba537530137636a>
+- https://community.chakralinux.org/t/failed-to-group-devices-the-name-org-fedoraproject-config-printing-was-not-provided-by-any-service-files/6919
