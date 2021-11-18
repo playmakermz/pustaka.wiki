@@ -38,5 +38,5 @@ Ghost087@protonmail.com
 - https://github.com/playmakermz/arch-build-guide
 - https://github.com/playmakermz/warkop-website
 - http://batumz.herokuapp.com/wiki/ 
--bhttps://gitlab.com/drawpalace/wiki/-/wikis/home 
+- https://gitlab.com/drawpalace/wiki/-/wikis/home 
 # Sekian terimakasih
