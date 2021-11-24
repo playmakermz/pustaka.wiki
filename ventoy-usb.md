@@ -14,5 +14,6 @@ sudo ./VentoyWeb.sh
 
 ## Pranala menarik
 - https://www.linuxsec.org/2021/03/membuat-multiboot-usb-menggunakan-ventoy.html
+- http://batumz.herokuapp.com/wiki/multiple-bootable-usb-mengunakan-ventoy/
 
 
