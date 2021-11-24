@@ -13,6 +13,8 @@ ALTER USER 'root'@'localhost' IDENTIFIED VIA mysql_native_password USING PASSWOR
 ```
 password adalah 'root'
 
+## wiki contoh sql 
+- https://lms.onnocenter.or.id/wiki/index.php/Sql
 
 pranala menarik:
 - https://stackoverflow.com/questions/69935085/mysql-mariadb-cant-open-and-lock-privilege-tables-table-mysql-servers-doesn
