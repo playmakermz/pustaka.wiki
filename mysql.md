@@ -19,6 +19,7 @@ password adalah 'root'
 pranala menarik:
 1. https://www.sqlshack.com/how-to-backup-and-restore-mysql-databases-using-the-mysqldump-command/
 2. https://blog.cpanel.com/how-to-back-up-and-restore-mysql-databases-in-cpanel/
+1. https://www.tutorialspoint.com/sql/sql-data-types.htm
 - https://stackoverflow.com/questions/69935085/mysql-mariadb-cant-open-and-lock-privilege-tables-table-mysql-servers-doesn
 - https://dfar.io/setting-up-sql-server-in-arch-linux/
 - https://dfar.io/setting-up-sql-server-in-arch-linux/
