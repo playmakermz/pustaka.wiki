@@ -15,3 +15,5 @@ cd gutenprint-5.2.13
 make
 sudo make install
 ```
+
+- reference : https://seegatesite.com/driver-printer-canon-pixma-g2010-ubuntu/
