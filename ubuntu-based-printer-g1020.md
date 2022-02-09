@@ -1,0 +1,17 @@
+## type this commend on terminal
+```
+sudo apt install cups cups-pdf
+sudo systemctl restart cups; sudo systemctl start cups ;sudo systemctl enable cups
+```
+
+## Optional 
+
+```	
+sudo apt-get build-dep cups-common libgutenprint-dev gimp-gutenprint
+wget https://sourceforge.net/projects/gimp-print/files/gutenprint-5.2/5.2.13/gutenprint-5.2.13.tar.bz2/download
+tar xvf download
+cd gutenprint-5.2.13
+./configure
+make
+sudo make install
+```
