@@ -4,6 +4,10 @@ sudo apt install cups cups-pdf
 sudo systemctl restart cups; sudo systemctl start cups ;sudo systemctl enable cups
 ```
 
+## Using Driver printer from canon
+
+download and ekstrak file dari sini https://asia.canon/en/support/0101091901?model=4469C
+
 ## Optional 
 
 ```	
